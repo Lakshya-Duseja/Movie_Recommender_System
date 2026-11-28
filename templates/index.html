@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Recommender</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🎬 Movie Recommender System</h1>
+    <form action="/recommend" method="POST">
+    <label for="user_id">Enter User ID:</label>
+    <input type="number" name="user_id" required>
+    
+    <label for="n">Number of Recommendations:</label>
+    <input type="number" name="n" value="10" min="1" max="20">
+    
+    <button type="submit">Get Recommendations</button>
+    </form>
+  </div>
+</body>
+</html>

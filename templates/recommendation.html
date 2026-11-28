@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recommendations</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Top Recommendations for User {{ user_id }}</h1>
+    <table>
+      <tr>
+        <th>Movie Title</th>
+        <th>Predicted Rating</th>
+      </tr>
+      {% for title, rating in recommendations %}
+      <tr>
+        <td>{{ title }}</td>
+        <td>{{ rating }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    <a href="/">🔙 Back</a>
+  </div>
+</body>
+</html>
